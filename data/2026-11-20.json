@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-20",
+  "weekday": "周五",
+  "window": "11-19 08:00 → 11-20 14:00",
+  "sources": "新闻出版署 · 网信办 · 东方财富 · IT之家 · 量子位 · 百度热搜 · GitHub",
+  "headlines": [
+    { "tag": "国际 / 宏观", "title": "中俄美元首深圳会晤，史上首次三方聚首" },
+    { "tag": "AI / 商业化", "title": "大模型圈地结束：DeepSeek 限额、豆包 68 元订阅，全行业转入收费" },
+    { "tag": "游戏", "title": "网易 Q3 游戏收入罕见下滑，港股单日跌超 19%" }
+  ],
+  "sectors": [
+    { "name": "国内大事", "count": 5 },
+    { "name": "金融", "count": 5 },
+    { "name": "互联网", "count": 5 },
+    { "name": "AI", "count": 4 },
+    { "name": "科技", "count": 4 },
+    { "name": "开发与开源", "count": 4 },
+    { "name": "游戏", "count": 4 },
+    { "name": "海外信号", "count": 3 },
+    { "name": "政策监管", "count": 2 }
+  ],
+  "github": [
+    { "repo": "erkamyaman/rust-anything", "stars": 5529, "lang": "Rust" },
+    { "repo": "krisgfx9/Wireless-Device-Battery-Monitor", "stars": 4751, "lang": "C++" },
+    { "repo": "gylive/google-ultra", "stars": 2475, "lang": "Python" },
+    { "repo": "Hut-hzf/ung220z-tool", "stars": 1829, "lang": "Python" },
+    { "repo": "bothaggsigym1988/frameglide", "stars": 1097, "lang": "—" },
+    { "repo": "Bodila51/gtavi-claudecode", "stars": 997, "lang": "Python" },
+    { "repo": "chuanqisun/spaceship", "stars": 957, "lang": "HTML" },
+    { "repo": "bookwjitchieni1986/blender-ai-mcp-addon", "stars": 834, "lang": "—" },
+    { "repo": "n4ze3m/tiny-voca", "stars": 775, "lang": "Python" }
+  ]
+}
