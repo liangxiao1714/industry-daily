@@ -2,7 +2,7 @@
 
 本文件是每日定时任务的唯一执行口径。改这里就能调口径，不用动定时任务。
 
-- 项目根目录：`C:\Users\Administrator\Documents\industry-daily\`（独立 git 仓库，已脱离 DSH 默认工作区）
+- 项目根目录：`D:\github\industry-daily\`（独立 git 仓库，位于 `D:\github` 仓库根目录下，已脱离 DSH 默认工作区）
 - 归档：`reports\<YYYY-MM>\<YYYY-MM-DD>-行业日报-v2.md`（纯文本）与 `-v2-带图.md`（带图）
 - 图片：`reports\<YYYY-MM>\assets\cover.png`、`sectors.png`、`github.png`
 - 出图数据：`data\<YYYY-MM-DD>.json`
@@ -198,10 +198,12 @@
 
 ### 用法
 ```powershell
-cd C:\Users\Administrator\Documents\industry-daily
-$py = "C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe"
-& $py src\render.py data\YYYY-MM-DD.json reports\<YYYY-MM>\assets
+cd D:\github\industry-daily
+python src\render.py data\YYYY-MM-DD.json reports\<YYYY-MM>\assets
 ```
+任意 Python 3 + Pillow 均可（本机 `python` 已装 Pillow 12.x）。若某 agent 环境没有 PATH 里的 python，用 DSH 内置解释器兜底：
+`& "C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe" src\render.py ...`
+依赖声明见 `requirements.txt`。
 输出 `cover.png`（封面 + 三条头条）、`sectors.png`（板块密度条形）、`github.png`（GitHub 新项目榜）。
 
 ### 输入 JSON
@@ -247,4 +249,5 @@ $py = "C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies
 - [ ] 纯文本版是否真的不含 `![`
 - [ ] 两份文件是否都已归档，图片是否在同月 `assets` 目录
 - [ ] `reports\INDEX.md` 是否已追加当日一行（日期 / 版式 / 条数 / 文件相对路径）
+- [ ] `python src\check_consistency.py <日期>` 是否输出 `[OK]`
 - [ ] 状态行：各板块条数 / 抓取失败的源 / 归档路径

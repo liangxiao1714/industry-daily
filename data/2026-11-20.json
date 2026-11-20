@@ -17,7 +17,7 @@
     { "name": "开发与开源", "count": 4 },
     { "name": "游戏", "count": 4 },
     { "name": "海外信号", "count": 3 },
-    { "name": "政策监管", "count": 2 }
+    { "name": "政策与监管", "count": 2 }
   ],
   "github": [
     { "repo": "erkamyaman/rust-anything", "stars": 5529, "lang": "Rust" },

@@ -4,15 +4,18 @@
 
 - 工作日 09:30、周末 11:30 各出一期，由 DeepSeek Harness 的定时任务驱动
 - 每期产出两份 Markdown（带图 / 纯文本）+ 三张数据图，全部按月份归档
-- 本项目是独立 git 仓库，不依赖 DSH 默认工作区
+- 本项目是独立 git 仓库，位于 `D:\github\industry-daily`，不依赖 DSH 默认工作区
+- 除 DSH 外，Claude Code / Codex / Cursor 等其他 agent 也可接手：先读 [`AGENTS.md`](AGENTS.md)
 
 ## 目录结构
 
 ```
 industry-daily/
 ├── BRIEF.md              采集与输出规范（唯一口径，改这里就能调日报）
+├── AGENTS.md             给其他 agent 的操作约定（读什么、改什么、怎么校验、怎么提交）
 ├── README.md             本文件
-├── .gitignore
+├── requirements.txt      Python 依赖（Pillow）
+├── .gitignore / .gitattributes
 ├── src/
 │   └── render.py         出图脚本（Pillow，无 matplotlib 依赖）
 ├── data/
@@ -34,13 +37,16 @@ industry-daily/
 
 在 DSH 里说一句「出一期今天的行业日报」，或等定时任务触发。执行体是 `BRIEF.md`，包含源清单、抓取预算、选题标准、版式与出图规范。
 
+交给其他 agent 时，让它先读 `AGENTS.md`——那里写清了每日流程、禁止动作和校验命令。
+
 ### 只出图（改完 data/*.json 后）
 
 ```powershell
-cd C:\Users\Administrator\Documents\industry-daily
-$py = "C:\Users\Administrator\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe"
-& $py src\render.py data\2026-11-20.json reports\2026-11\assets
+cd D:\github\industry-daily
+python src\render.py data\2026-11-20.json reports\2026-11\assets
 ```
+
+任意 Python 3 + Pillow 即可（`pip install -r requirements.txt`）。
 
 输出三个 PNG 路径。JSON 结构见 `BRIEF.md` 第六节。
 
