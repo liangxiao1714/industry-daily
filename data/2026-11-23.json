@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-23",
+  "weekday": "周一",
+  "window": "11-20 08:00 → 11-23 14:00",
+  "sources": "新闻出版署 · 东方财富 · IT之家 · 量子位 · 百度热搜 · GitHub Search API",
+  "headlines": [
+    { "tag": "海外信号", "title": "英伟达黄仁勋离任后，特朗普希望董事会重新聘用" },
+    { "tag": "金融", "title": "A股稳市组合拳：融资保证金比例降至 80%" },
+    { "tag": "AI", "title": "智谱发布 GLM-5.4，蚂蚁百灵医疗健康大模型全面开源" }
+  ],
+  "sectors": [
+    { "name": "国内大事", "count": 4 },
+    { "name": "政策与监管", "count": 3 },
+    { "name": "金融", "count": 5 },
+    { "name": "互联网", "count": 4 },
+    { "name": "AI", "count": 4 },
+    { "name": "科技", "count": 4 },
+    { "name": "开发与开源", "count": 3 },
+    { "name": "游戏", "count": 3 },
+    { "name": "海外信号", "count": 3 }
+  ],
+  "github": [
+    { "repo": "ItsNotRexed/Leonida", "stars": 16690, "description": "GTA6 Xbox 版原生 PC 重编译", "url": "https://github.com/ItsNotRexed/Leonida" },
+    { "repo": "bookwjitchieni1986/blender-ai-mcp-addon", "stars": 2756, "description": "Blender AI 助手与 MCP 服务器", "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon" },
+    { "repo": "EL4CTEO/fast-anything", "stars": 2206, "description": "只重写最慢的 5% 代码", "url": "https://github.com/EL4CTEO/fast-anything" },
+    { "repo": "iamajmeena/neonclipping", "stars": 2147, "description": "本地优先的视频切片引擎", "url": "https://github.com/iamajmeena/neonclipping" },
+    { "repo": "omonkeyz/xbox-emulator", "stars": 1100, "description": "Xbox Series X|S 构建 PC 运行进展", "url": "https://github.com/omonkeyz/xbox-emulator" },
+    { "repo": "0xkaka/homeport", "stars": 623, "description": "GitHub 近 7 天新建仓库", "url": "https://github.com/0xkaka/homeport" },
+    { "repo": "INK-Q/agy-fast", "stars": 611, "description": "Google Antigravity 的 MCP 加速插件", "url": "https://github.com/INK-Q/agy-fast" },
+    { "repo": "os6/nospeaker", "stars": 587, "description": "用 MacBook 触控板触觉马达发声", "url": "https://github.com/os6/nospeaker" },
+    { "repo": "replit/datacat", "stars": 564, "description": "自托管可观测性平台", "url": "https://github.com/replit/datacat" }
+  ]
+}
