@@ -4,3 +4,5 @@ __pycache__/
 Thumbs.db
 .DS_Store
 ~$*
+_site/
+*.zip
